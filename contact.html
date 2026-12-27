@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Amira Accessories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html">Amira Accessories</a>
+<button id="menuBtn">Menu</button>
+<nav id="nav">
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button id="darkBtn">Dark</button>
+</header>
+
+<main>
+<h1 style="text-align:center">Contact Us</h1>
+<form onsubmit="return sendForm()">
+<label>Your Name</label>
+<input type="text" required placeholder="Enter your name">
+
+<label>Your Email</label>
+<input type="email" required placeholder="Enter your email">
+
+<label>Subject</label>
+<select>
+<option>Order</option>
+<option>Question</option>
+<option>Delivery</option>
+</select>
+
+<label>Your Message</label>
+<textarea rows="5" required placeholder="Write your message"></textarea>
+
+<button type="submit">Send</button>
+</form>
+</main>
+
+<footer>
+<p>Amira Maher Riyad Mohamed - 2520196</p>
+<p>Amira Accessories © 2026</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
